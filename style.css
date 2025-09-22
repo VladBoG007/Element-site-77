@@ -1,0 +1,42 @@
+body{
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 90vh;
+}
+form{
+	display: block;
+	width: 200px;
+}
+input[type="text"]{
+	margin-bottom: 10px;
+	outline: none;
+	border: none;
+	border-bottom: 2px solid black;
+	color: #333;
+	font-size: 26px;
+	width: 160px;
+	text-align: center;
+}
+input[type="submit"]{
+	font-size: 24px;
+	color: white;
+	background: -webkit-linear-gradient(180deg, #0fdb19,#8e06fe);
+	border: 1px solid black;
+	border-radius: 50px;
+	width: 160px;
+	height: 60px;
+	padding: 15px;
+	opacity: 0;
+	transition: .3s;
+}
+input[type="submit"]:hover{
+	background: -webkit-linear-gradient(90deg, #0fdb19,#8e06fe);
+	transition: .3s;
+}
+input:not(:placeholder-shown) + 
+	input[type="submit"]{
+	opacity: 1;
+}
